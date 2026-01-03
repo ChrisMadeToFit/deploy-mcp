@@ -1,0 +1,15 @@
+[project]
+name = "deploy-mcp"
+version = "1.0.0"
+description = "Secure file deployment MCP server for Claude Code - with mandatory comparison before upload"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+deploy-mcp = "server:mcp.run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

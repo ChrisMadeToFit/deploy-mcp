@@ -1,0 +1,8 @@
+{
+  "ssh_key": "C:/Users/YOUR-USERNAME/.ssh/id_ed25519",
+  "ssh_host": "username@your-server.com",
+  "server_base": "/var/www/html/your-website",
+  "local_backup_dir": "C:/Users/YOUR-USERNAME/Desktop",
+  "max_timeout": 30,
+  "compare_expiry_seconds": 1800
+}
